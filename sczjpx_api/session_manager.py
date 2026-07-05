@@ -6,7 +6,6 @@ from collections.abc import Callable
 from pathlib import Path
 
 from .captcha_limiter import (
-    CaptchaRateLimitError,
     format_cooldown_message,
     get_cooldown_remaining,
 )

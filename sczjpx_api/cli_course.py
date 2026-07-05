@@ -4,7 +4,6 @@ import argparse
 import json
 import sys
 from dataclasses import asdict
-from pathlib import Path
 
 from . import get_session_manager
 from .config import DEFAULT_COOKIES_FILE

@@ -2,7 +2,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import sys
 
 from . import get_session_manager
 from .config import DEFAULT_COOKIES_FILE

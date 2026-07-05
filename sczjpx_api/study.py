@@ -8,7 +8,7 @@ from dataclasses import dataclass, field
 from typing import Any, Callable
 
 from .client import HttpClient
-from .responses import ApiResponse, parse_code_response
+from .responses import ApiResponse
 
 
 HourStartCallback = Callable[[str, str, dict[str, str]], None]

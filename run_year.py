@@ -9,7 +9,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from sczjpx_api import get_session_manager
-from sczjpx_api.config import DEFAULT_ACCOUNT_FILE, DEFAULT_COOKIES_FILE
+from sczjpx_api.config import DEFAULT_COOKIES_FILE
 
 
 def _default_years(raw: str | None) -> list[str]:

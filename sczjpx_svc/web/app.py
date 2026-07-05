@@ -127,8 +127,9 @@ def _safe_account(d: dict, store=None, *, include_error_log: bool = True) -> dic
 @app.get("/", response_class=HTMLResponse)
 async def index(request: Request):
     return templates.TemplateResponse(
+        request,
         "index.html",
-        {"request": request, "PLATFORM": PLATFORM, "LOGO_LETTER": LOGO_LETTER},
+        {"PLATFORM": PLATFORM, "LOGO_LETTER": LOGO_LETTER},
     )
 
 

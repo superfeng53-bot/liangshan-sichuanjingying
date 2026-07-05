@@ -13,7 +13,7 @@ from .captcha_limiter import (
     report_recognition_success,
 )
 from .client import HttpClient
-from .config import LOGIN_PAGE, LOGIN_PATH
+from .config import LOGIN_PATH
 
 
 @dataclass
